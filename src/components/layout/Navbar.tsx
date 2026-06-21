@@ -20,45 +20,47 @@ export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md shadow-sm border-b border-border">
-      <div className="container mx-auto px-4 md:px-6 h-16 md:h-20 flex items-center justify-between">
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-2">
-          <div className="w-10 h-10 bg-primary text-white flex items-center justify-center font-bold text-xl rounded-md">
-            AT
-          </div>
-          <span className="font-heading font-bold text-xl md:text-2xl text-primary tracking-tight">
-            Anugrah Teknik
-          </span>
-        </Link>
+    <>
+      <header className="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md shadow-sm border-b border-border">
+        <div className="container mx-auto px-4 md:px-6 h-16 md:h-20 flex items-center justify-between">
+          {/* Logo */}
+          <Link href="/" className="flex items-center gap-2">
+            <div className="w-10 h-10 bg-primary text-white flex items-center justify-center font-bold text-xl rounded-md">
+              AT
+            </div>
+            <span className="font-heading font-bold text-xl md:text-2xl text-primary tracking-tight">
+              Anugrah Teknik
+            </span>
+          </Link>
 
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8">
-          {NAV_LINKS.map((link) => {
-            const isActive = pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
-            return (
-              <Link
-                key={link.name}
-                href={link.href}
-                className={`text-[15px] font-medium transition-colors hover:text-accent ${
-                  isActive ? 'text-accent' : 'text-text-primary'
-                }`}
-              >
-                {link.name}
-              </Link>
-            );
-          })}
-        </nav>
+          {/* Desktop Nav */}
+          <nav className="hidden md:flex items-center gap-6 lg:gap-8">
+            {NAV_LINKS.map((link) => {
+              const isActive = pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
+              return (
+                <Link
+                  key={link.name}
+                  href={link.href}
+                  className={`text-[15px] font-medium transition-colors hover:text-accent ${
+                    isActive ? 'text-accent' : 'text-text-primary'
+                  }`}
+                >
+                  {link.name}
+                </Link>
+              );
+            })}
+          </nav>
 
-        {/* Mobile Menu Button */}
-        <button
-          className="md:hidden text-primary p-2"
-          onClick={() => setIsMobileMenuOpen(true)}
-          aria-label="Open mobile menu"
-        >
-          <Menu className="w-6 h-6" />
-        </button>
-      </div>
+          {/* Mobile Menu Button */}
+          <button
+            className="md:hidden text-primary p-2"
+            onClick={() => setIsMobileMenuOpen(true)}
+            aria-label="Open mobile menu"
+          >
+            <Menu className="w-6 h-6" />
+          </button>
+        </div>
+      </header>
 
       {/* Mobile Nav Overlay */}
       <AnimatePresence>
@@ -119,6 +121,6 @@ export function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </>
   );
 }
