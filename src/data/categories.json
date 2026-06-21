@@ -1,0 +1,9 @@
+[
+  { "slug": "seal-gasket", "nama": "Seal & Gasket", "deskripsi": "Seal mekanis, gasket lembaran, flange gasket, dan spiral wound gasket.", "ikon": "seal" },
+  { "slug": "o-ring-washer", "nama": "O-Ring & Washer", "deskripsi": "O-ring berbagai ukuran dan material, backup ring, washer karet.", "ikon": "circle" },
+  { "slug": "selang-karet", "nama": "Selang Karet", "deskripsi": "Selang industri, hidrolik, vakum, dan radiator.", "ikon": "hose" },
+  { "slug": "bantalan-karet", "nama": "Bantalan Karet", "deskripsi": "Anti-vibration mount, rubber pad, dock fender, expansion joint.", "ikon": "pad" },
+  { "slug": "profil-karet", "nama": "Profil Karet", "deskripsi": "Profil karet custom: D-profile, P-profile, T-profile.", "ikon": "profile" },
+  { "slug": "karet-lembaran", "nama": "Karet Lembaran", "deskripsi": "NBR, SBR, EPDM, Neoprene, Silikon dalam berbagai ukuran.", "ikon": "sheet" },
+  { "slug": "custom-order", "nama": "Custom Order", "deskripsi": "Produksi komponen karet custom sesuai dengan kebutuhan spesifik dan spesifikasi gambar dari pelanggan.", "ikon": "settings" }
+]

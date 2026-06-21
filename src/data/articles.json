@@ -1,0 +1,35 @@
+[
+  {
+    "id": "art-001",
+    "slug": "panduan-memilih-material-karet",
+    "judul": "Panduan Memilih Material Karet yang Tepat untuk Industri Anda",
+    "kategori": "Panduan Produk",
+    "ringkasan": "Memahami karakteristik tiap jenis material karet membantu Anda memilih produk yang tepat untuk kebutuhan industri spesifik.",
+    "konten": "Memilih material karet yang tepat merupakan langkah kritis dalam mendesain aplikasi industri yang aman dan efisien...",
+    "thumbnail": "/images/products/product-9.jpeg",
+    "tanggal": "2025-06-10",
+    "penulis": "Tim Anugrah Teknik"
+  },
+  {
+    "id": "art-002",
+    "slug": "perbedaan-nbr-epdm-silikon",
+    "judul": "Perbedaan NBR, EPDM, dan Silikon: Mana yang Cocok untuk Aplikasi Anda?",
+    "kategori": "Tips Teknis",
+    "ringkasan": "Perbandingan lengkap ketiga material populer ini beserta keunggulan masing-masing pada aplikasi industri.",
+    "konten": "NBR unggul untuk aplikasi yang berhubungan dengan minyak dan bahan bakar. EPDM menawarkan ketahanan cuaca terbaik. Sementara silikon...",
+    "thumbnail": "/images/products/product-10.jpeg",
+    "tanggal": "2025-06-12",
+    "penulis": "Tim Anugrah Teknik"
+  },
+  {
+    "id": "art-003",
+    "slug": "cara-merawat-produk-karet",
+    "judul": "Cara Merawat Produk Karet Industri Agar Lebih Awet",
+    "kategori": "Pemeliharaan",
+    "ringkasan": "Langkah-langkah praktis dan efektif untuk merawat komponen karet mesin Anda guna memperpanjang masa pakainya dan menghemat biaya.",
+    "konten": "Perawatan komponen karet sangat penting untuk menghindari kerusakan dini. Beberapa hal yang harus dihindari antara lain paparan sinar UV berlebih dan zat kimia korosif. Simpan di tempat yang sejuk dan pastikan selalu bersih dari minyak berlebih jika bukan peruntukannya...",
+    "thumbnail": "/images/products/product-8.jpeg",
+    "tanggal": "2025-06-15",
+    "penulis": "Tim Anugrah Teknik"
+  }
+]

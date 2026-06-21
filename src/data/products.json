@@ -1,0 +1,132 @@
+[
+  {
+    "id": "prod-001",
+    "slug": "roller-karet-industri",
+    "sku": "ROL-IND-01",
+    "nama": "Roller Karet Polyurethane",
+    "kategoriSlug": "custom-order",
+    "material": ["Polyurethane", "NBR"],
+    "deskripsiSingkat": "Roller karet Polyurethane untuk mesin industri, tahan gesekan dan bahan kimia.",
+    "deskripsiLengkap": "Roller karet berkualitas tinggi yang dibuat secara custom menggunakan material Polyurethane atau NBR. Cocok untuk mesin percetakan, conveyor, dan pabrik kertas.",
+    "spesifikasi": {
+      "material": "Polyurethane / NBR",
+      "ukuranTersedia": "Custom sesuai pesanan",
+      "suhuOperasi": "-20°C hingga 80°C",
+      "tekananKerja": "Tinggi",
+      "standarMutu": "ISO 9001"
+    },
+    "aplikasi": ["Mesin Cetak", "Conveyor", "Manufaktur Kertas", "Tekstil"],
+    "foto": [
+      "/images/products/product-1.jpeg",
+      "/images/products/product-2.jpeg"
+    ],
+    "status": "tersedia",
+    "unggulan": true,
+    "produkTerkait": ["prod-002", "prod-004"],
+    "createdAt": "2025-06-01"
+  },
+  {
+    "id": "prod-002",
+    "slug": "mounting-karet-peredam",
+    "sku": "MNT-PRD-02",
+    "nama": "Mounting Karet Peredam Getaran",
+    "kategoriSlug": "karet-lembaran",
+    "material": ["SBR", "NR"],
+    "deskripsiSingkat": "Karet mounting peredam getaran untuk mesin berat dan genset.",
+    "deskripsiLengkap": "Mounting karet industri yang dirancang khusus untuk meredam getaran dan kebisingan pada mesin-mesin pabrik, genset, dan kompresor.",
+    "spesifikasi": {
+      "material": "Natural Rubber (NR) / SBR",
+      "ukuranTersedia": "Berbagai ukuran standar dan custom",
+      "suhuOperasi": "-30°C hingga 70°C",
+      "tekananKerja": "N/A",
+      "standarMutu": "ASTM D2000"
+    },
+    "aplikasi": ["Genset", "Kompresor", "Mesin Berat", "Pompa Air"],
+    "foto": [
+      "/images/products/product-3.jpeg",
+      "/images/products/product-4.jpeg"
+    ],
+    "status": "tersedia",
+    "unggulan": true,
+    "produkTerkait": ["prod-001"],
+    "createdAt": "2025-06-05"
+  },
+  {
+    "id": "prod-003",
+    "slug": "selang-karet-silikon",
+    "sku": "SLG-SIL-03",
+    "nama": "Selang Karet Silikon Food Grade",
+    "kategoriSlug": "selang-karet",
+    "material": ["Silikon"],
+    "deskripsiSingkat": "Selang karet silikon transparan berkualitas food grade untuk industri makanan dan minuman.",
+    "deskripsiLengkap": "Selang silikon fleksibel yang aman untuk makanan (Food Grade) dengan ketahanan suhu panas yang tinggi. Sangat cocok diaplikasikan pada mesin kopi, dispenser air, dan pabrik makanan.",
+    "spesifikasi": {
+      "material": "Silicone Rubber (Food Grade)",
+      "ukuranTersedia": "Diameter 5mm - 50mm",
+      "suhuOperasi": "-50°C hingga 200°C",
+      "tekananKerja": "Sedang",
+      "standarMutu": "FDA Approved"
+    },
+    "aplikasi": ["F&B", "Medis", "Farmasi", "Laboratorium"],
+    "foto": [
+      "/images/products/product-5.jpeg",
+      "/images/products/product-6.jpeg"
+    ],
+    "status": "tersedia",
+    "unggulan": true,
+    "produkTerkait": ["prod-004", "prod-005"],
+    "createdAt": "2025-06-10"
+  },
+  {
+    "id": "prod-004",
+    "slug": "seal-karet-custom",
+    "sku": "SEAL-CUS-04",
+    "nama": "Seal Karet Custom NBR",
+    "kategoriSlug": "seal-gasket",
+    "material": ["NBR"],
+    "deskripsiSingkat": "Seal karet custom berbahan NBR yang tahan oli dan tekanan tinggi.",
+    "deskripsiLengkap": "Pembuatan seal karet custom presisi tinggi yang dapat menyesuaikan berbagai bentuk dan dimensi. Dirancang khusus untuk tahan terhadap minyak, oli hidrolik, dan tekanan mesin.",
+    "spesifikasi": {
+      "material": "NBR",
+      "ukuranTersedia": "Custom",
+      "suhuOperasi": "-30°C hingga 100°C",
+      "tekananKerja": "Hingga 200 bar",
+      "standarMutu": "ISO 9001"
+    },
+    "aplikasi": ["Otomotif", "Hidrolik", "Mesin Industri"],
+    "foto": [
+      "/images/products/product-7.jpeg",
+      "/images/products/product-8.jpeg"
+    ],
+    "status": "tersedia",
+    "unggulan": false,
+    "produkTerkait": ["prod-001"],
+    "createdAt": "2025-06-12"
+  },
+  {
+    "id": "prod-005",
+    "slug": "karet-profil-ekstrusi",
+    "sku": "KPE-EPDM-05",
+    "nama": "Karet Profil Ekstrusi EPDM",
+    "kategoriSlug": "seal-gasket",
+    "material": ["EPDM"],
+    "deskripsiSingkat": "Karet profil ekstrusi untuk kusen pintu dan jendela aluminium.",
+    "deskripsiLengkap": "Karet profil EPDM memberikan daya tahan cuaca dan anti-UV yang sangat baik. Sangat ideal untuk sealing kusen aluminium, pintu mobil, dan panel listrik outdoor.",
+    "spesifikasi": {
+      "material": "EPDM",
+      "ukuranTersedia": "Custom profil / roll",
+      "suhuOperasi": "-40°C hingga 120°C",
+      "tekananKerja": "N/A",
+      "standarMutu": "ASTM D2000"
+    },
+    "aplikasi": ["Konstruksi", "Karoseri", "Panel Listrik"],
+    "foto": [
+      "/images/products/product-9.jpeg",
+      "/images/products/product-10.jpeg"
+    ],
+    "status": "tersedia",
+    "unggulan": true,
+    "produkTerkait": ["prod-002", "prod-003"],
+    "createdAt": "2025-06-15"
+  }
+]

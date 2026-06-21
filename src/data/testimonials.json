@@ -1,0 +1,5 @@
+[
+  { "nama": "Budi Santoso", "perusahaan": "PT Maju Konstruksi", "foto": "/images/company/testi-1.jpg", "isi": "Kualitas produk karet dari Anugrah Teknik sangat memuaskan, sangat tahan lama untuk aplikasi alat berat kami." },
+  { "nama": "Siti Aminah", "perusahaan": "CV Tirtamas Raya", "foto": "/images/company/testi-2.jpg", "isi": "Pelayanan sangat cepat, O-ring custom yang kami pesan sesuai dengan presisi tinggi." },
+  { "nama": "Hendra Wijaya", "perusahaan": "PT Sinar Manufaktur", "foto": "/images/company/testi-3.jpg", "isi": "Sangat responsif dan profesional. Karet custom dan bantalan karet yang diproduksi terbukti presisi serta tahan lama di lapangan." }
+]

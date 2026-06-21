@@ -1,0 +1,16 @@
+[
+  {
+    "kategori": "Produk & Spesifikasi",
+    "items": [
+      { "pertanyaan": "Produk apa saja yang tersedia di Anugrah Teknik?", "jawaban": "Kami menyediakan produk karet industri seperti Seal & Gasket, O-Ring & Washer, Selang Karet, Bantalan Karet, Profil Karet, dan Karet Lembaran." },
+      { "pertanyaan": "Apakah tersedia produk karet custom sesuai spesifikasi saya?", "jawaban": "Ya, kami dapat memproduksi barang custom sesuai dengan gambar teknis atau spesifikasi yang Anda butuhkan." }
+    ]
+  },
+  {
+    "kategori": "Pemesanan & Pembayaran",
+    "items": [
+      { "pertanyaan": "Berapa minimum order (MOQ) untuk pemesanan produk?", "jawaban": "MOQ bervariasi bergantung pada jenis produk. Untuk produk ready stock, MOQ sangat fleksibel. Untuk produk custom, MOQ akan disesuaikan dengan kebutuhan produksi." },
+      { "pertanyaan": "Bagaimana cara melakukan pemesanan produk?", "jawaban": "Anda dapat menghubungi kami melalui WhatsApp atau form kontak. Tim sales kami akan membantu memproses pesanan Anda." }
+    ]
+  }
+]
